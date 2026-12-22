@@ -97,6 +97,10 @@ img {
     border-radius: 50px;
 }
 
+[hidden] {
+    display: none !Important;
+}
+
 @media screen and (max-width: 600px) {
     body {
       padding: 15px;
