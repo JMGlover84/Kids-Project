@@ -1,7 +1,7 @@
-body {
+ body { 
     background-color: gray;
     font-family: Arial, sans-serif;
-}
+} 
 
 .card {
     background-color: skyblue;
@@ -95,6 +95,12 @@ img {
 .button:hover {
     background-color:yellow;
     border-radius: 50px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    color: white;
 }
 
 [hidden] {

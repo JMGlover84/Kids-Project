@@ -42,3 +42,10 @@ timer = setInterval(function() {
 }, 2600);
 
 });
+
+const essence = {
+    id: 1, 
+    name: "Essence",
+    favoriteFood: "Pasta",
+    favoriteColor: "Pink",
+}
